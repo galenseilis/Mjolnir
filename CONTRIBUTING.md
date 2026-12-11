@@ -4,7 +4,7 @@ Thanks for taking the time to contribute.
 
 ## Development setup
 
-Requires Python 3.7+ and [uv](https://docs.astral.sh/uv/).
+Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/).
 
 ```bash
 git clone https://github.com/galenseilis/Mjolnir.git
