@@ -10,7 +10,7 @@ packages = ["src/thorhammer"]
 name = "Thor-Hammer"
 version = "0.0.10"
 authors = [
-  { name="Galen Seilis", email="galen.seilis@seilis.ca" },
+  { name="Galen Seilis" },
 ]
 description = "Defeating causal dragons with interpretable machine learning informed by causal assumptions."
 readme = "README.md"
