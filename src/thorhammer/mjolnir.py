@@ -234,7 +234,7 @@ class Mjolnir(transforms.DAGModel):
         -----
         This function is not guaranteed to work and depends on the properties of the DAG and learned functions.
         """
-        ...
+        raise NotImplementedError("inv() is not implemented yet.")
 
     def pinv(self, X):
         """
